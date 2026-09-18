@@ -36,6 +36,15 @@
 <a href="https://www.arduino.cc/"><img src="https://skillicons.dev/icons?i=arduino" width="70"></a>
 <a href="https://www.espressif.com/"><img src="https://raw.githubusercontent.com/espressif/espressif-docs/main/docs/_static/espressif-logo.svg" width="70"></a>
 
+### 🧠 Data Structures & Algorithms
+
+<p align="left">
+
+<a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" width="70"></a>
+<a href="https://www.cprogramming.com/"><img src="https://skillicons.dev/icons?i=c" width="70"></a>
+
+</p>
+
 ### Tools
 <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="70"></a>
 <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="70"></a>
