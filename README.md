@@ -24,13 +24,24 @@ Interested in Electronics, Defence Technology & Intelligent Systems
 
 <a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" width="70"></a> <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="70"></a> <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="70"></a> <a href="https://www.cprogramming.com/"><img src="https://skillicons.dev/icons?i=c" width="70"></a> <a href="https://kotlinlang.org/"><img src="https://skillicons.dev/icons?i=kotlin" width="70"></a>
 
-### Web Development
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="70"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="70"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=javascript" width="70"></a>
-
 ### Embedded & Electronics
 
 <a href="https://www.arduino.cc/"><img src="https://skillicons.dev/icons?i=arduino" width="70"></a> <a href="https://www.espressif.com/"><img src="https://raw.githubusercontent.com/espressif/espressif-docs/main/docs/_static/espressif-logo.svg" width="70"></a>
+
+### Web Development
+
+**Frontend**
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="70"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="70"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=javascript" width="70"></a> <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="70"></a>
+
+**Backend**
+
+<a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" width="70"></a> <a href="https://spring.io/projects/spring-boot"><img src="https://skillicons.dev/icons?i=spring" width="70"></a>
+
+**Database**
+
+<a href="https://www.w3schools.com/sql/"><img src="https://skillicons.dev/icons?i=mysql" width="70"></a>
+
 
 ### Data Structures & Algorithms
 
@@ -68,15 +79,11 @@ Interested in Electronics, Defence Technology & Intelligent Systems
 * Combine Electronics + Computer Science
 
 ---
-
 ## GitHub Stats
 
-![Kunal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight)
-
----
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=bhattacharjeekunal1234-stack&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
 ## Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](YOUR_LINKEDIN)
