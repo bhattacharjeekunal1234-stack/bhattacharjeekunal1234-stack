@@ -1,5 +1,5 @@
 
-# Hi, I'm Kunal
+# Hi, I'm Kunal Bhattacharjee
 
 I'm a B.Tech student pursuing **Electronics and Computer Science Engineering (ECSE) at KIIT University**.
 
